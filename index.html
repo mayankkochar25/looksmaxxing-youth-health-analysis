@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Looksmaxxing &amp; Youth Health — Data &amp; Policy Analysis</title>
+  <meta name="description" content="A risk-stratified data analysis separating evidence-backed grooming and fitness habits from unregulated drugs, SARMs, and extreme practices." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Youth Health Data Series</a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#risk-matrix">Risk Matrix</a>
+        <a href="#prevalence">Survey Data</a>
+        <a href="#substances">Substances</a>
+        <a href="#creators">Creators</a>
+        <a href="#timeline">2026 Timeline</a>
+        <a href="#methodology">SQL &amp; Methods</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Public Health &amp; Data Analysis</p>
+          <h1>Where everyday self-improvement ends and black-market risk begins</h1>
+          <p class="deck">
+            Online appearance-optimization culture ("looksmaxxing") mixes basic strength training, sleep, and sunscreen with unapproved SARMs, grey-market peptides, and off-label oncology drugs. This report separates the evidence from the hype using UK, US, Canadian, and global benchmarks—without merging incompatible samples.
+          </p>
+          <p class="byline">By <strong>Mayank Kochar</strong> · Compiled December 2026 · Sources: UKAD/Censuswide, Poison.org, Sagoe et al., YRBS, PMC</p>
+        </div>
+        <figure class="hero-figure">
+          <img src="./assets/strength-training.jpg" alt="Strength training barbell and plates in a gym setting" />
+          <figcaption>Evidence-backed resistance training sits at Risk Tier 1—unlike grey-market pharmaceuticals. Photo: Public domain, Wikimedia Commons.</figcaption>
+        </figure>
+      </div>
+
+      <div class="kpi-strip" role="region" aria-label="Headline figures">
+        <div class="kpi-item">
+          <span class="kpi-value">33%</span>
+          <span class="kpi-label">UK youth (16–25) lifetime online SARMs purchase after social exposure</span>
+          <span class="kpi-source">UKAD / Censuswide, May 2026 (n=1,043)</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-value">43%</span>
+          <span class="kpi-label">Parents with no confidence understanding SARMs health risks</span>
+          <span class="kpi-source">UKAD / Censuswide, Apr 2026 (n=1,000)</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-value">6.4%</span>
+          <span class="kpi-label">Global male lifetime anabolic steroid prevalence estimate</span>
+          <span class="kpi-source">Sagoe et al., 2014 (187 studies)</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-value">3–9 mo</span>
+          <span class="kpi-label">Documented bone-damage onset from off-label erdafitinib misuse</span>
+          <span class="kpi-source">Poison.org, 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Two Sides of Looksmaxxing -->
+    <section id="risk-matrix" class="section container">
+      <div class="section-head">
+        <h2>Two sides of looksmaxxing: habits vs. harm</h2>
+        <p class="section-lead">Filter practices by category to compare evidence-backed "softmaxxing" routines against extreme non-drug behaviors and unregulated or off-label drugs on a 1–5 risk rubric.</p>
+      </div>
+
+      <div class="split-feature">
+        <div class="split-main">
+          <div class="filter-bar" role="tablist" aria-label="Filter practices">
+            <button class="filter-btn active" data-cat="All">All practices</button>
+            <button class="filter-btn" data-cat="Softmaxxing">Positive / Evidence-backed</button>
+            <button class="filter-btn" data-cat="Extreme Non-Drug">Extreme Non-Drug</button>
+            <button class="filter-btn" data-cat="Unregulated / Off-Label Drugs">Unregulated / Off-Label Drugs</button>
+          </div>
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3>Average risk tier by category (1 = lowest, 5 = severe)</h3>
+              <span class="chart-note">Dynamic count: <span id="matrixCount">16</span> practices shown</span>
+            </div>
+            <div class="chart-wrap short">
+              <canvas id="riskCategoryChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <figure class="side-figure">
+          <img src="./assets/skincare-routine.jpg" alt="Sunscreen and basic skincare bottle" />
+          <figcaption>Basic cleansing, protein, sleep, and sunscreen carry minimal risk when practiced consistently. Photo: Wikimedia Commons (CC BY-SA 4.0).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 3: Survey & Prevalence Data -->
+    <section id="prevalence" class="section container">
+      <div class="section-head">
+        <h2>Survey &amp; prevalence benchmarks</h2>
+        <p class="section-lead">Each bar below reflects its own country, sample size, and year. UK SARMs survey figures are intentionally separated from global, US, and Canadian steroid studies.</p>
+      </div>
+
+      <div class="charts-two-col">
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3>UKAD / Censuswide SARMs exposure &amp; awareness (2026)</h3>
+            <span class="chart-note">UK youth n=1,043 (16–25) · Parents n=1,000 (29+)</span>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="ukadChart"></canvas>
+          </div>
+          <p class="chart-caption">Source: UK Anti-Doping / Censuswide (collected April 2026, released May 2026). Weekly+ exposure includes 5% daily+.</p>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3>Cross-study lifetime AAS prevalence</h3>
+            <span class="chart-note">Do not average across designs</span>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="aasChart"></canvas>
+          </div>
+          <p class="chart-caption">Sagoe et al. (2014, 187-study global meta-analysis) · US YRBS (PMC9762502) · Canada (PMC10571510, n=2,774; 20.5% of users reported dependence indicator).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Unprescribed Substances Explorer -->
+    <section id="substances" class="section container">
+      <div class="section-head">
+        <h2>Unprescribed substances &amp; documented risks</h2>
+        <p class="section-lead">Search or sort all 16 practices and compounds, including off-label oncology drug erdafitinib ("heightmaxxing"), grey-market peptides, and stimulants.</p>
+      </div>
+
+      <div class="substance-intro">
+        <div class="table-controls">
+          <input id="substanceSearch" type="search" placeholder="Search practice, drug, risk, or organ system..." aria-label="Search substances" />
+          <select id="substanceSort" aria-label="Sort substances">
+            <option value="tier_desc">Sort: Highest risk first</option>
+            <option value="tier_asc">Sort: Lowest risk first</option>
+            <option value="name_asc">Sort: Name (A–Z)</option>
+          </select>
+        </div>
+        <figure class="inline-thumb">
+          <img src="./assets/pharma-vials.jpg" alt="Historic glass pharmaceutical bottles and powders" />
+          <figcaption>Unregulated online vials carry unknown purity &amp; dosing. Wikimedia Commons (CC BY 4.0).</figcaption>
+        </figure>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table" id="substanceTable">
+          <thead>
+            <tr>
+              <th>Practice / Compound</th>
+              <th>Category</th>
+              <th>Evidence &amp; Legal Status</th>
+              <th>Primary Documented Risks</th>
+              <th class="num">Tier</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+          <tbody id="substanceTbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 5: Creator Ecosystem (Global vs India) -->
+    <section id="creators" class="section container">
+      <div class="section-head">
+        <h2>Who drives the trend: global &amp; Indian creator landscape</h2>
+        <p class="section-lead">A text-only, neutral overview of representative creators and monetization funnels—no copyrighted headshots or unverified follower counts.</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter creators">
+        <button class="creator-filter active" data-region="All">All</button>
+        <button class="creator-filter" data-region="Global">Global</button>
+        <button class="creator-filter" data-region="India">India</button>
+        <button class="creator-filter" data-region="Course Funnel">Course Funnels</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table" id="creatorTable">
+          <thead>
+            <tr>
+              <th>Creator</th>
+              <th>Handle / Alias</th>
+              <th>Region</th>
+              <th>Tier</th>
+              <th>Monetization Model</th>
+              <th>Content Focus &amp; Context</th>
+            </tr>
+          </thead>
+          <tbody id="creatorTbody"></tbody>
+        </table>
+      </div>
+
+      <aside class="callout-india">
+        <h3>India context</h3>
+        <p>
+          Reporting in <em>Open The Magazine</em> (July 2026) and <em>The Nod Mag</em> (March 2026) notes how global looksmaxxing aesthetics adapt locally across Indian men's fitness and grooming channels—including Hindi/English face ratings and surgery Q&amp;As. Separately, the UK <strong>Centre for Young Lives</strong> (June 2026) focus-group report documented skin-bleaching pressure directed at South Asian and Brown teens on social media.
+        </p>
+      </aside>
+    </section>
+
+    <!-- Section 6: 2026 Context & Fact-Check Timeline -->
+    <section id="timeline" class="section container">
+      <div class="section-head">
+        <h2>2026 context &amp; fact-check timeline</h2>
+        <p class="section-lead">Verified public events are kept strictly separate from unconfirmed viral claims.</p>
+      </div>
+
+      <div class="timeline-grid">
+        <div id="timelineList" class="timeline-list"></div>
+
+        <aside class="fact-check-box">
+          <h3>Fact-check: unconfirmed rumor</h3>
+          <p class="fact-status">Status: Unconfirmed</p>
+          <p>
+            A viral 2026 social media claim alleges that a teenager died from looksmaxxing-related human growth hormone (HGH). No verified 2026 primary news report or coroner record could be located for this claim, so it is excluded from verified incident counts.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 7: Collapsible Methodology, SQL & Credits -->
+    <section id="methodology" class="section container">
+      <div class="section-head">
+        <h2>Methodology, SQL queries &amp; credits</h2>
+      </div>
+
+      <details class="accordion" open>
+        <summary>SQL analysis (`analysis.sql`) — click copy to reuse</summary>
+        <div class="sql-toolbar">
+          <span>Standard SQL / DuckDB / SQLite</span>
+          <button id="copySqlBtn" class="copy-btn" type="button">Copy SQL</button>
+        </div>
+        <pre id="sqlCode">Loading SQL snippet...</pre>
+      </details>
+
+      <details class="accordion">
+        <summary>Data limitations &amp; sample caveats</summary>
+        <div class="accordion-body">
+          <ul>
+            <li>UKAD / Censuswide (May 2026) uses separate youth (n=1,043) and parent (n=1,000) samples and measures UK online SARMs exposure, not global prevalence.</li>
+            <li>Sagoe et al. (2014) is a 187-study global meta-analysis of anabolic-androgenic steroids (AAS), distinct in design from single-country youth surveys (US YRBS, Canada PMC10571510).</li>
+            <li>Risk tiers (1–5) are an analytical rubric summarizing clinical guidance and regulatory status, not clinical advice.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>Wikimedia Commons photo credits</summary>
+        <div class="accordion-body" id="creditsList">Loading credits...</div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="help-note">
+        <strong>Health note:</strong> This analysis is for informational and portfolio purposes only. If you or someone you know is using unprescribed hormones, SARMs, or peptides, consult a qualified physician or contact local poison-control / youth-health support services confidentially.
+      </p>
+      <p class="footer-meta">
+        © 2026 Mayank Kochar · <a href="https://github.com/mayankkochar25/looksmaxxing-youth-health-analysis" target="_blank" rel="noopener">GitHub Repository</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

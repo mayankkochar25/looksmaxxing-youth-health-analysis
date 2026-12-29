@@ -1,0 +1,9 @@
+.taste-skill/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+tmp_*
+*.png
+!assets/*.png

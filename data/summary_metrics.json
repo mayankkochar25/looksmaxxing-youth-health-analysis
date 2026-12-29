@@ -1,0 +1,527 @@
+{
+  "generated_by": "analysis.py",
+  "quality_checks": {
+    "substance_rows": 16,
+    "prevalence_rows": 18,
+    "incident_rows": 7,
+    "creator_rows": 6,
+    "duplicate_practices": 0,
+    "missing_risk_tiers": 0,
+    "missing_prevalence_pct": 0
+  },
+  "headline_metrics": {
+    "ukad_lifetime_sarms_pct": 33.0,
+    "ukad_parents_no_confidence_pct": 43.0,
+    "sagoe_global_male_aas_pct": 6.4,
+    "erdafitinib_bone_damage_window": "3-9 mo"
+  },
+  "risk_by_category": {
+    "Softmaxxing": {
+      "count": 4,
+      "avg_risk_tier": 1.0,
+      "high_risk_count": 0
+    },
+    "Extreme Non-Drug": {
+      "count": 2,
+      "avg_risk_tier": 4.0,
+      "high_risk_count": 2
+    },
+    "Unregulated / Off-Label Drugs": {
+      "count": 10,
+      "avg_risk_tier": 4.1,
+      "high_risk_count": 8
+    }
+  },
+  "high_risk_organ_systems": {
+    "Cardiac / Hepatic / Endocrine": 1,
+    "Hepatic / Endocrine": 1,
+    "Dermatological / Vascular": 1,
+    "Metabolic / Cardiac": 1,
+    "Systemic / Metabolic": 1,
+    "Neurological / Cardiac": 1,
+    "Hepatic / Teratogenic": 1,
+    "Skeletal / Ocular": 1
+  },
+  "substance_risk_matrix": [
+    {
+      "practice": "Strength training (resistance exercise)",
+      "category": "Softmaxxing",
+      "evidence_status": "Evidence-backed",
+      "legal_status_summary": "Legal everywhere; standard exercise",
+      "primary_documented_risks": "Low if using proper form; minor musculoskeletal strain risk",
+      "risk_tier": 1,
+      "organ_system": "Musculoskeletal",
+      "source": "WHO Physical Activity Guidelines / ACSM"
+    },
+    {
+      "practice": "Sleep hygiene (7-9 hrs consistent schedule)",
+      "category": "Softmaxxing",
+      "evidence_status": "Evidence-backed",
+      "legal_status_summary": "Legal everywhere; lifestyle habit",
+      "primary_documented_risks": "None; supports hormonal and cognitive recovery",
+      "risk_tier": 1,
+      "organ_system": "Endocrine / Neurological",
+      "source": "CDC / National Sleep Foundation"
+    },
+    {
+      "practice": "Whole-food protein & balanced nutrition",
+      "category": "Softmaxxing",
+      "evidence_status": "Evidence-backed",
+      "legal_status_summary": "Legal everywhere; dietary habit",
+      "primary_documented_risks": "None for healthy individuals",
+      "risk_tier": 1,
+      "organ_system": "Metabolic",
+      "source": "WHO / ICMR dietary guidance"
+    },
+    {
+      "practice": "Daily cleanser + broad-spectrum sunscreen",
+      "category": "Softmaxxing",
+      "evidence_status": "Evidence-backed",
+      "legal_status_summary": "OTC cosmetic; legal",
+      "primary_documented_risks": "Low; rare contact irritation",
+      "risk_tier": 1,
+      "organ_system": "Dermatological",
+      "source": "AAD / Dermatological consensus"
+    },
+    {
+      "practice": "Bonesmashing (repeated blunt facial impact)",
+      "category": "Extreme Non-Drug",
+      "evidence_status": "Harmful / No evidence",
+      "legal_status_summary": "Self-inflicted physical practice",
+      "primary_documented_risks": "Facial fractures; nerve damage; chronic asymmetry; concussion",
+      "risk_tier": 4,
+      "organ_system": "Craniofacial / Neurological",
+      "source": "Clinical case reports & Poison.org 2026"
+    },
+    {
+      "practice": "Extreme calorie restriction (\"starvemaxxing\")",
+      "category": "Extreme Non-Drug",
+      "evidence_status": "Harmful / No evidence",
+      "legal_status_summary": "Self-inflicted dietary restriction",
+      "primary_documented_risks": "Nutrient deficiency; eating disorders; muscle wasting; arrhythmia",
+      "risk_tier": 4,
+      "organ_system": "Metabolic / Cardiac",
+      "source": "NHS / Eating disorder clinical guidance"
+    },
+    {
+      "practice": "Anabolic-androgenic steroids (nandrolone / trenbolone / drostanolone)",
+      "category": "Unregulated / Off-Label Drugs",
+      "evidence_status": "Unapproved non-medical use",
+      "legal_status_summary": "Controlled substance (prescription-only / Class C UK / Schedule III US)",
+      "primary_documented_risks": "Cardiomyopathy; liver toxicity; endocrine suppression; infertility; mood disorder",
+      "risk_tier": 5,
+      "organ_system": "Cardiac / Hepatic / Endocrine",
+      "source": "UKAD 2026 & Poison.org 2026"
+    },
+    {
+      "practice": "SARMs (enobosarm / ostarine / ligandrol)",
+      "category": "Unregulated / Off-Label Drugs",
+      "evidence_status": "Unapproved for human consumption",
+      "legal_status_summary": "Not FDA/MHRA approved; often sold as \"research chemicals\"",
+      "primary_documented_risks": "Hepatotoxicity; HDL suppression; hormone disruption; unknown purity",
+      "risk_tier": 4,
+      "organ_system": "Hepatic / Endocrine",
+      "source": "UKAD 2026 (Censuswide) & FDA warnings"
+    },
+    {
+      "practice": "Melanotan II (injected tanning peptide)",
+      "category": "Unregulated / Off-Label Drugs",
+      "evidence_status": "Unapproved",
+      "legal_status_summary": "Unlicensed / illegal to market as cosmetic or drug in UK/US/EU",
+      "primary_documented_risks": "Nausea; priapism; atypical moles; melanoma risk; contamination",
+      "risk_tier": 4,
+      "organ_system": "Dermatological / Vascular",
+      "source": "Poison.org 2026 & TGA/MHRA advisories"
+    },
+    {
+      "practice": "Retatrutide (grey-market research peptide)",
+      "category": "Unregulated / Off-Label Drugs",
+      "evidence_status": "Investigational (not approved)",
+      "legal_status_summary": "Not approved for retail sale; counterfeit grey-market risk",
+      "primary_documented_risks": "GI distress; tachycardia; unknown dosing; unregulated impurities",
+      "risk_tier": 4,
+      "organ_system": "Metabolic / Cardiac",
+      "source": "Poison.org 2026 & clinical trial status"
+    },
+    {
+      "practice": "DNP (2,4-dinitrophenol)",
+      "category": "Unregulated / Off-Label Drugs",
+      "evidence_status": "Banned for human use",
+      "legal_status_summary": "Illegal to sell for consumption; industrial chemical",
+      "primary_documented_risks": "Fatal hyperthermia; multi-organ failure; no antidote",
+      "risk_tier": 5,
+      "organ_system": "Systemic / Metabolic",
+      "source": "UKAD / FSA & Poison.org 2026"
+    },
+    {
+      "practice": "Methamphetamine (non-medical fat loss / stimulant)",
+      "category": "Unregulated / Off-Label Drugs",
+      "evidence_status": "Illegal / high abuse",
+      "legal_status_summary": "Controlled substance (Class A UK / Schedule II US)",
+      "primary_documented_risks": "Severe addiction; psychosis; stroke; cardiac arrest",
+      "risk_tier": 5,
+      "organ_system": "Neurological / Cardiac",
+      "source": "Poison.org 2026 & NIDA"
+    },
+    {
+      "practice": "Finasteride (off-label / non-prescribed hair loss)",
+      "category": "Unregulated / Off-Label Drugs",
+      "evidence_status": "Prescription-only (approved for AGA)",
+      "legal_status_summary": "Legal only with valid prescription; risks rise without oversight",
+      "primary_documented_risks": "Sexual dysfunction; mood changes; requires medical monitoring",
+      "risk_tier": 3,
+      "organ_system": "Endocrine / Neurological",
+      "source": "FDA / MHRA prescribing information"
+    },
+    {
+      "practice": "Minoxidil (oral/topical off-label use)",
+      "category": "Unregulated / Off-Label Drugs",
+      "evidence_status": "Topical OTC; oral Rx-only",
+      "legal_status_summary": "Legal OTC (topical) or Rx (oral)",
+      "primary_documented_risks": "Dizziness; tachycardia; fluid retention (oral); scalp irritation",
+      "risk_tier": 2,
+      "organ_system": "Cardiac / Dermatological",
+      "source": "AAD / Clinical dermatology guidelines"
+    },
+    {
+      "practice": "Isotretinoin (non-prescribed severe acne use)",
+      "category": "Unregulated / Off-Label Drugs",
+      "evidence_status": "Prescription-only (strictly regulated)",
+      "legal_status_summary": "Controlled prescribing; teratogenic monitoring required",
+      "primary_documented_risks": "Severe birth defects; liver enzyme elevation; dry mucosa; mood monitoring",
+      "risk_tier": 4,
+      "organ_system": "Hepatic / Teratogenic",
+      "source": "FDA iPLEDGE / MHRA guidance"
+    },
+    {
+      "practice": "Erdafitinib (off-label \"heightmaxxing\")",
+      "category": "Unregulated / Off-Label Drugs",
+      "evidence_status": "Oncology Rx only (FGFR inhibitor)",
+      "legal_status_summary": "Approved solely for specific urothelial cancers; extreme misuse",
+      "primary_documented_risks": "Premature growth-plate closure / bone damage (3-9 mo onset); hyperphosphatemia; retinal toxicity",
+      "risk_tier": 5,
+      "organ_system": "Skeletal / Ocular",
+      "source": "Poison.org 2026"
+    }
+  ],
+  "youth_prevalence_benchmarks": [
+    {
+      "study_id": "ukad_2026_youth",
+      "source_name": "UK Anti-Doping / Censuswide",
+      "geography": "United Kingdom",
+      "population": "Youth aged 16-25",
+      "sample_size": 1043,
+      "year_collected": "2026-04",
+      "metric_name": "Lifetime online SARMs purchase after social media exposure (All)",
+      "value_pct": 33.0,
+      "notes": "Published May 2026; survey conducted April 2026"
+    },
+    {
+      "study_id": "ukad_2026_youth",
+      "source_name": "UK Anti-Doping / Censuswide",
+      "geography": "United Kingdom",
+      "population": "Youth aged 16-25 (Male)",
+      "sample_size": 1043,
+      "year_collected": "2026-04",
+      "metric_name": "Lifetime online SARMs purchase (Male)",
+      "value_pct": 39.0,
+      "notes": "Subgroup share from UKAD/Censuswide May 2026 release"
+    },
+    {
+      "study_id": "ukad_2026_youth",
+      "source_name": "UK Anti-Doping / Censuswide",
+      "geography": "United Kingdom",
+      "population": "Youth aged 16-25 (Female)",
+      "sample_size": 1043,
+      "year_collected": "2026-04",
+      "metric_name": "Lifetime online SARMs purchase (Female)",
+      "value_pct": 29.0,
+      "notes": "Subgroup share from UKAD/Censuswide May 2026 release"
+    },
+    {
+      "study_id": "ukad_2026_youth",
+      "source_name": "UK Anti-Doping / Censuswide",
+      "geography": "United Kingdom",
+      "population": "Youth aged 16-25",
+      "sample_size": 1043,
+      "year_collected": "2026-04",
+      "metric_name": "Past-year SARMs purchase",
+      "value_pct": 20.0,
+      "notes": "Approx. 1 in 5 respondents"
+    },
+    {
+      "study_id": "ukad_2026_youth",
+      "source_name": "UK Anti-Doping / Censuswide",
+      "geography": "United Kingdom",
+      "population": "Youth aged 16-25",
+      "sample_size": 1043,
+      "year_collected": "2026-04",
+      "metric_name": "Past-month SARMs purchase",
+      "value_pct": 6.7,
+      "notes": "Approx. 1 in 15 respondents"
+    },
+    {
+      "study_id": "ukad_2026_youth",
+      "source_name": "UK Anti-Doping / Censuswide",
+      "geography": "United Kingdom",
+      "population": "Youth aged 16-25",
+      "sample_size": 1043,
+      "year_collected": "2026-04",
+      "metric_name": "Weekly+ social media SARMs exposure",
+      "value_pct": 29.0,
+      "notes": "5% reported daily+ exposure"
+    },
+    {
+      "study_id": "ukad_2026_youth",
+      "source_name": "UK Anti-Doping / Censuswide",
+      "geography": "United Kingdom",
+      "population": "Youth aged 16-25",
+      "sample_size": 1043,
+      "year_collected": "2026-04",
+      "metric_name": "Daily+ social media SARMs exposure",
+      "value_pct": 5.0,
+      "notes": "Subset of weekly+ exposure"
+    },
+    {
+      "study_id": "ukad_2026_youth",
+      "source_name": "UK Anti-Doping / Censuswide",
+      "geography": "United Kingdom",
+      "population": "Youth aged 16-25",
+      "sample_size": 1043,
+      "year_collected": "2026-04",
+      "metric_name": "Unaware of SARMs health risks",
+      "value_pct": 25.0,
+      "notes": "Approx. 1 in 4 respondents unaware of risks"
+    },
+    {
+      "study_id": "ukad_2026_parents",
+      "source_name": "UK Anti-Doping / Censuswide",
+      "geography": "United Kingdom",
+      "population": "Parents/carers aged 29+ of 14-19-year-olds",
+      "sample_size": 1000,
+      "year_collected": "2026-04",
+      "metric_name": "Confident understanding SARMs risks",
+      "value_pct": 45.0,
+      "notes": "Separate parent sample; April 2026"
+    },
+    {
+      "study_id": "ukad_2026_parents",
+      "source_name": "UK Anti-Doping / Censuswide",
+      "geography": "United Kingdom",
+      "population": "Parents/carers aged 29+ of 14-19-year-olds",
+      "sample_size": 1000,
+      "year_collected": "2026-04",
+      "metric_name": "No confidence at all understanding SARMs risks",
+      "value_pct": 43.0,
+      "notes": "Separate parent sample; April 2026"
+    },
+    {
+      "study_id": "sagoe_2014_global",
+      "source_name": "Sagoe et al. (Annals of Epidemiology)",
+      "geography": "Global meta-analysis",
+      "population": "187 studies pooled",
+      "sample_size": 187,
+      "year_collected": "2014",
+      "metric_name": "Lifetime AAS prevalence (All)",
+      "value_pct": 3.3,
+      "notes": "Global meta-analysis; NOT directly comparable to single-country youth surveys"
+    },
+    {
+      "study_id": "sagoe_2014_global",
+      "source_name": "Sagoe et al. (Annals of Epidemiology)",
+      "geography": "Global meta-analysis",
+      "population": "187 studies pooled (Male)",
+      "sample_size": 187,
+      "year_collected": "2014",
+      "metric_name": "Lifetime AAS prevalence (Male)",
+      "value_pct": 6.4,
+      "notes": "Global meta-analysis male estimate"
+    },
+    {
+      "study_id": "sagoe_2014_global",
+      "source_name": "Sagoe et al. (Annals of Epidemiology)",
+      "geography": "Global meta-analysis",
+      "population": "187 studies pooled (Female)",
+      "sample_size": 187,
+      "year_collected": "2014",
+      "metric_name": "Lifetime AAS prevalence (Female)",
+      "value_pct": 1.6,
+      "notes": "Global meta-analysis female estimate"
+    },
+    {
+      "study_id": "yrbs_pmc9762502",
+      "source_name": "US YRBS Analysis (PMC9762502)",
+      "geography": "United States",
+      "population": "Adolescents",
+      "sample_size": 0,
+      "year_collected": "2022",
+      "metric_name": "Lifetime AAS prevalence (All)",
+      "value_pct": 2.98,
+      "notes": "J Child Adolesc Subst Abuse; pooled YRBS waves (exact n varies by wave)"
+    },
+    {
+      "study_id": "yrbs_pmc9762502",
+      "source_name": "US YRBS Analysis (PMC9762502)",
+      "geography": "United States",
+      "population": "Adolescent boys",
+      "sample_size": 0,
+      "year_collected": "2022",
+      "metric_name": "Lifetime AAS prevalence (Boys)",
+      "value_pct": 3.46,
+      "notes": "J Child Adolesc Subst Abuse"
+    },
+    {
+      "study_id": "yrbs_pmc9762502",
+      "source_name": "US YRBS Analysis (PMC9762502)",
+      "geography": "United States",
+      "population": "Adolescent girls",
+      "sample_size": 0,
+      "year_collected": "2022",
+      "metric_name": "Lifetime AAS prevalence (Girls)",
+      "value_pct": 2.41,
+      "notes": "J Child Adolesc Subst Abuse"
+    },
+    {
+      "study_id": "canada_pmc10571510",
+      "source_name": "Canadian Study of Adolescent Health Behaviors (PMC10571510)",
+      "geography": "Canada",
+      "population": "Adolescents and young adults",
+      "sample_size": 2774,
+      "year_collected": "2023",
+      "metric_name": "Lifetime AAS use (All)",
+      "value_pct": 1.6,
+      "notes": "National Canadian cohort; n=2,774"
+    },
+    {
+      "study_id": "canada_pmc10571510",
+      "source_name": "Canadian Study of Adolescent Health Behaviors (PMC10571510)",
+      "geography": "Canada",
+      "population": "AAS users subset",
+      "sample_size": 2774,
+      "year_collected": "2023",
+      "metric_name": "Used larger amounts or longer than intended (dependence indicator)",
+      "value_pct": 20.5,
+      "notes": "Approx. 1 in 5 of lifetime AAS users"
+    }
+  ],
+  "documented_incidents_2026": [
+    {
+      "event_date": "2026-04",
+      "entity": "Clavicular (Braden Peters; age 20)",
+      "category": "Incident",
+      "status": "verified",
+      "summary": "Mid-livestream suspected overdose and hospitalization in April 2026.",
+      "source_note": "Public news reporting (verified)"
+    },
+    {
+      "event_date": "2026-06",
+      "entity": "Centre for Young Lives (UK)",
+      "category": "Policy Report",
+      "status": "verified",
+      "summary": "June 2026 report highlighted social media looksmaxxing pressure including skin-bleaching narratives directed at South Asian and Brown teens.",
+      "source_note": "Centre for Young Lives (June 2026)"
+    },
+    {
+      "event_date": "2026-07",
+      "entity": "Connor Murphy (age 32)",
+      "category": "Incident",
+      "status": "verified",
+      "summary": "Died in Thailand in an apparent drowning; police reported unused syringes and unidentified white pills at the scene (not linked to cause of death; autopsy/toxicology pending in July 2026 reports).",
+      "source_note": "July 2026 news reporting (cause of death pending)"
+    },
+    {
+      "event_date": "2026-09",
+      "entity": "Clavicular (Braden Peters)",
+      "category": "Legal",
+      "status": "verified",
+      "summary": "Massachusetts criminal charges filed (rape; drugging for sexual intercourse; providing alcohol to a minor); allegations denied.",
+      "source_note": "Court/news reporting"
+    },
+    {
+      "event_date": "2026-11-10",
+      "entity": "Get Huge: Looksmaxxing to Death (Hulu)",
+      "category": "Media",
+      "status": "verified",
+      "summary": "Three-episode Hulu docuseries premiered Nov 10 2026 examining extreme fitness and looksmaxxing subcultures including Leo & Longevity and Connor Murphy.",
+      "source_note": "Hulu release documentation"
+    },
+    {
+      "event_date": "2026-12-21",
+      "entity": "Clavicular (Braden Peters)",
+      "category": "Legal",
+      "status": "verified",
+      "summary": "Pleaded not guilty to Massachusetts criminal charges.",
+      "source_note": "Court/news reporting"
+    },
+    {
+      "event_date": "2026-00",
+      "entity": "Viral \"teen HGH death\" rumor",
+      "category": "Fact-Check",
+      "status": "unconfirmed",
+      "summary": "Viral claim of a teen dying from looksmaxxing-related human growth hormone (HGH) — no verified 2026 primary news or coroner report located.",
+      "source_note": "Flagged unconfirmed after source review"
+    }
+  ],
+  "creator_ecosystem": [
+    {
+      "creator": "Clavicular (Braden Eric Peters)",
+      "handle_or_alias": "Clavicular",
+      "region": "US / Global",
+      "primary_tier": "Hardmaxxing",
+      "monetization_model": "Livestreaming / sponsorships",
+      "content_focus": "PSL ratings; extreme looksmaxxing; livestreaming",
+      "notable_context": "April 2026 suspected overdose/hospitalization; Sept 2026 MA charges (allegations denied; pleaded not guilty Dec 21 2026).",
+      "reference_url": "https://www.google.com/search?q=Clavicular+Braden+Peters+2026+news"
+    },
+    {
+      "creator": "Bojack",
+      "handle_or_alias": "bojackspsl",
+      "region": "US / Global",
+      "primary_tier": "Course Funnel",
+      "monetization_model": "Meta video ads to paid community (Skool)",
+      "content_focus": "Step-by-step looksmaxxing blueprints",
+      "notable_context": "Runs Meta video ads directing traffic to skool.com/bojack/about (\"The Looks Blueprint\").",
+      "reference_url": "https://www.skool.com/bojack/about"
+    },
+    {
+      "creator": "Vikramrizz (Vikram Aaditya)",
+      "handle_or_alias": "@vikram_rizz / @vikram_aaditya",
+      "region": "India",
+      "primary_tier": "Mixed",
+      "monetization_model": "Social content / brand / community",
+      "content_focus": "Hindi/English face ratings; grooming; surgery Q&A",
+      "notable_context": "Tailored to Indian men; includes limb-lengthening Q&A discussion with Dr. Sushen Dhawan.",
+      "reference_url": "https://www.youtube.com/@vikram_aaditya"
+    },
+    {
+      "creator": "Kareem Shami (Syrian Psycho)",
+      "handle_or_alias": "Mogwart's Academy",
+      "region": "Global",
+      "primary_tier": "Course Funnel",
+      "monetization_model": "Academy / coaching / social content",
+      "content_focus": "Transformation content & looksmaxxing academy model",
+      "notable_context": "Representative of mixed transformation-to-academy creator funnel.",
+      "reference_url": "https://www.google.com/search?q=Kareem+Shami+Mogwarts+Academy"
+    },
+    {
+      "creator": "Dillon Latham",
+      "handle_or_alias": "dillonlatham",
+      "region": "Global",
+      "primary_tier": "Softmaxxing",
+      "monetization_model": "Brand deals / grooming products / social",
+      "content_focus": "Skincare; hair care; grooming routines",
+      "notable_context": "Leans toward accessible everyday grooming rather than pharmaceuticals.",
+      "reference_url": "https://www.google.com/search?q=Dillon+Latham+grooming+skincare"
+    },
+    {
+      "creator": "Brett Maverick",
+      "handle_or_alias": "brettmaverick",
+      "region": "Global",
+      "primary_tier": "Softmaxxing",
+      "monetization_model": "Apparel / grooming / sponsorships",
+      "content_focus": "Style; fitness; grooming habits",
+      "notable_context": "Represents mainstream self-improvement side of appearance content.",
+      "reference_url": "https://www.google.com/search?q=Brett+Maverick+grooming+fitness"
+    }
+  ]
+}
